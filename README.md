@@ -6,7 +6,9 @@ SiftRoll is a Tinder-style camera-roll cleaner for iPhone. Every photo in your l
 
 ## Screenshots
 
-> Screenshots to be added. (Placeholder: deck, album picker, pending-deletion queue, and Settings, in English and 繁中.)
+| Application | Bulk Delete | Time period choose |
+| --- | --- | --- |
+| <img src="docs/screenshots/application.jpg" alt="Application" width="260"> | <img src="docs/screenshots/bulk-delete.jpg" alt="Bulk Delete" width="260"> | <img src="docs/screenshots/time-period-choose.jpg" alt="Time period choose" width="260"> |
 
 ## Features
 
@@ -80,6 +82,7 @@ Design/                        app icon and design assets
 Scripts/                       helper scripts (see docs/DEVELOPMENT.md)
 SupportingFiles/               Info.plist and supporting files
 docs/DEVELOPMENT.md            internal workflow and troubleshooting
+docs/screenshots/              README screenshots
 ```
 
 All UI strings live in `Localizable.strings` and are looked up through `LocalizationManager.t(_:)`, which loads the `.lproj` bundle for the selected language at runtime (SwiftUI's built-in `Text("key")` only follows the system language). The one-time deletion notice and the permission alert show both languages via `LocalizationManager.bilingual(_:)`. Hong Kong terminology is used throughout the Chinese strings.
